@@ -1,0 +1,37 @@
+# Copy this file to config.toml and edit it.
+
+[settings]
+interval_minutes = 15        # how often --watch checks the feeds
+max_alerts_per_run = 20      # safety cap so a busy feed can't flood you
+database = "seen.sqlite"     # remembers posts already seen
+
+# Any RSS or Atom feed works: job boards, freelance marketplaces, forums, blogs.
+[[feeds]]
+name = "We Work Remotely: Programming"
+url = "https://weworkremotely.com/categories/remote-programming-jobs.rss"
+
+[[feeds]]
+name = "We Work Remotely: All jobs"
+url = "https://weworkremotely.com/remote-jobs.rss"
+
+[[feeds]]
+name = "Himalayas"
+url = "https://himalayas.app/jobs/rss"
+
+# Rules are checked in order; the first one that matches names the alert.
+# include: at least one word must appear · require: all must appear · exclude: none may appear
+# Matching is whole-word and case-insensitive ("bot" does not match "robotics").
+[[rules]]
+name = "Scraping & automation"
+include = ["scraping", "scraper", "web scraping", "automation", "automate", "selenium", "playwright", "bot"]
+exclude = ["unpaid", "commission only"]
+
+[[rules]]
+name = "Python"
+include = ["python", "django", "fastapi"]
+exclude = ["senior staff", "principal", "10+ years"]
+
+[notify]
+console = true
+telegram = false   # needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID in .env
+email = false      # needs SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, EMAIL_TO in .env

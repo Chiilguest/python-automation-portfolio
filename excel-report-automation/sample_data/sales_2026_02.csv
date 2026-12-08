@@ -1,0 +1,191 @@
+order_no;sale_date;shop;region;item;category;quantity;price
+10195;02.02.2026;Plovdiv Center;Plovdiv; Yoga Mat;Fitness;1;22,49
+;;;;;;;
+10196;24.02.2026;Sofia Mall  ;Sofia; Swim Goggles;Swimming;1;11,69
+10197;17.02.2026;Plovdiv Center  ;Plovdiv;tent 2p;Outdoor;2;149,99
+10198;08.02.2026;Burgas Plaza  ;Burgas;Tent 2P  ;Outdoor;2;149,99
+10199;15.02.2026;Plovdiv Center;Plovdiv;SWIM GOGGLES;Swimming;3;12,99
+10200;28.02.2026;Varna Grand;Varna; Running Shoes;Footwear;2;80,99
+10201;23.02.2026;varna grand;Varna;trail shoes;Footwear;2;109,99
+10202;20.02.2026;Plovdiv Center  ;Plovdiv;trail shoes;Footwear;1;109,99
+10203;20.02.2026;PLOVDIV CENTER;Plovdiv;YOGA MAT;Fitness;3;19,99
+10204;13.02.2026;Plovdiv Center  ;Plovdiv;Swim Goggles  ;Swimming;2;10,39
+10205;17.02.2026; Varna Grand;Varna;Road Bike Helmet  ;Cycling;2;44,99
+10206;28.02.2026;Sofia Mall;Sofia;Trail Shoes;Footwear;3;87,99
+10207;15.02.2026;Varna Grand;Varna;DUMBBELL SET;Fitness;1;53,99
+10208;13.02.2026;varna grand;Varna; Cycling Gloves;Cycling;2;19,99
+10209;11.02.2026;Varna Grand  ;Varna; Cycling Gloves;Cycling;3;19,99
+10210;22.02.2026;SOFIA RING;Sofia;Cycling Gloves  ;Cycling;2;19,99
+10211;03.02.2026;Sofia Mall  ;Sofia;TRAIL SHOES;Footwear;2;109,99
+10212;18.02.2026;sofia ring;Sofia;Cycling Gloves  ;Cycling;1;15,99
+10213;11.02.2026;burgas plaza;Burgas;SWIM GOGGLES;Swimming;3;12,99
+10214;28.02.2026; Plovdiv Center;Plovdiv;Hiking Backpack 30L  ;Outdoor;3;62,99
+10215;20.02.2026;plovdiv center;Plovdiv;Running Shoes  ;Footwear;1;89,99
+10216;17.02.2026;burgas plaza;Burgas;Trail Shoes  ;Footwear;1;109,99
+10217;28.02.2026;Sofia Ring  ;Sofia;Tent 2P  ;Outdoor;1;149,99
+10218;04.02.2026; Plovdiv Center;Plovdiv;Swim Goggles  ;Swimming;1;10,39
+10219;28.02.2026;varna grand;Varna; Dumbbell Set;Fitness;2;47,99
+10220;01.02.2026;Burgas Plaza;Burgas;football;Team Sports;2;22,99
+10221;09.02.2026;sofia ring;Sofia;Running Shoes;Footwear;3;89,99
+10222;01.02.2026; Plovdiv Center;Plovdiv;Cycling Gloves  ;Cycling;1;19,99
+10223;03.02.2026;varna grand;Varna;Football;Team Sports;1;22,99
+10224;07.02.2026;Burgas Plaza  ;Burgas; Trail Shoes;Footwear;2;98,99
+10225;06.02.2026;plovdiv center;Plovdiv;Tent 2P  ;Outdoor;1;149,99
+10226;20.02.2026;Burgas Plaza  ;Burgas;CYCLING GLOVES;Cycling;1;19,99
+10227;25.02.2026;Sofia Ring;Sofia;Yoga Mat  ;Fitness;2;24,99
+10228;15.02.2026; Plovdiv Center;Plovdiv;TRAIL SHOES;Footwear;3;98,99
+10229;15.02.2026;Burgas Plaza  ;Burgas;Tent 2P  ;Outdoor;2;149,99
+10230;04.02.2026; Burgas Plaza;Burgas;DUMBBELL SET;Fitness;1;53,99
+10231;22.02.2026;PLOVDIV CENTER;Plovdiv;Trail Shoes;Footwear;3;87,99
+10232;22.02.2026;Burgas Plaza  ;Burgas;Tent 2P;Outdoor;1;149,99
+10233;20.02.2026;VARNA GRAND;Varna;Dumbbell Set;Fitness;1;59,99
+10234;07.02.2026; Plovdiv Center;Plovdiv;dumbbell set;Fitness;1;59,99
+10235;04.02.2026; Plovdiv Center;Plovdiv;ROAD BIKE HELMET;Cycling;1;44,99
+10236;05.02.2026; Sofia Ring;Sofia;HIKING BACKPACK 30L;Outdoor;2;55,99
+10237;18.02.2026; Burgas Plaza;Burgas;Dumbbell Set  ;Fitness;3;59,99
+10238;28.02.2026;Varna Grand  ;Varna; Trail Shoes;Footwear;3;109,99
+10239;15.02.2026;Sofia Mall;Sofia;HIKING BACKPACK 30L;Outdoor;1;69,99
+10240;19.02.2026;Varna Grand  ;Varna;FOOTBALL;Team Sports;2;20,69
+10241;13.02.2026;Sofia Mall  ;Sofia;road bike helmet;Cycling;1;49,99
+10242;15.02.2026; Burgas Plaza;Burgas;Yoga Mat  ;Fitness;3;24,99
+10243;28.02.2026; Varna Grand;Varna;trail shoes;Footwear;1;109,99
+10244;13.02.2026;BURGAS PLAZA;Burgas; Hiking Backpack 30L;Outdoor;2;69,99
+10245;24.02.2026;Plovdiv Center  ;Plovdiv;hiking backpack 30l;Outdoor;1;69,99
+10246;03.02.2026;Sofia Ring  ;Sofia;cycling gloves;Cycling;2;19,99
+10247;07.02.2026;burgas plaza;Burgas;Swim Goggles  ;Swimming;1;12,99
+10248;04.02.2026; Sofia Ring;Sofia;YOGA MAT;Fitness;1;24,99
+10249;20.02.2026;SOFIA RING;Sofia;dumbbell set;Fitness;1;59,99
+10250;15.02.2026;Varna Grand  ;Varna;yoga mat;Fitness;2;19,99
+10251;21.02.2026;BURGAS PLAZA;Burgas;tent 2p;Outdoor;3;119,99
+10252;05.02.2026;plovdiv center;Plovdiv;CYCLING GLOVES;Cycling;2;19,99
+10253;21.02.2026; Varna Grand;Varna;tent 2p;Outdoor;1;149,99
+10254;12.02.2026; Sofia Mall;Sofia;football;Team Sports;2;22,99
+10255;15.02.2026;Varna Grand  ;Varna;road bike helmet;Cycling;1;49,99
+10256;03.02.2026;plovdiv center;Plovdiv;Cycling Gloves;Cycling;3;19,99
+10257;17.02.2026;Burgas Plaza  ;Burgas;Football  ;Team Sports;2;20,69
+10258;26.02.2026; Burgas Plaza;Burgas; Football;Team Sports;3;22,99
+10259;21.02.2026;burgas plaza;Burgas;TENT 2P;Outdoor;1;149,99
+10260;17.02.2026;varna grand;Varna;Football;Team Sports;1;22,99
+10261;26.02.2026;sofia mall;Sofia;Tent 2P;Outdoor;1;149,99
+10262;02.02.2026;sofia ring;Sofia; Swim Goggles;Swimming;1;11,69
+10263;17.02.2026;burgas plaza;Burgas; Tent 2P;Outdoor;2;149,99
+10264;10.02.2026;PLOVDIV CENTER;Plovdiv;CYCLING GLOVES;Cycling;2;17,99
+10265;02.02.2026;Burgas Plaza  ;Burgas;cycling gloves;Cycling;3;19,99
+10266;04.02.2026;Plovdiv Center  ;Plovdiv;trail shoes;Footwear;2;98,99
+10267;24.02.2026;PLOVDIV CENTER;Plovdiv;Road Bike Helmet;Cycling;3;39,99
+10268;03.02.2026;Plovdiv Center  ;Plovdiv;Yoga Mat  ;Fitness;2;24,99
+10269;21.02.2026;PLOVDIV CENTER;Plovdiv;CYCLING GLOVES;Cycling;3;17,99
+10270;23.02.2026;Burgas Plaza;Burgas;Yoga Mat  ;Fitness;1;24,99
+10271;21.02.2026;VARNA GRAND;Varna;SWIM GOGGLES;Swimming;1;12,99
+10272;21.02.2026;Sofia Mall;Sofia;Swim Goggles;Swimming;3;11,69
+10273;01.02.2026; Plovdiv Center;Plovdiv;swim goggles;Swimming;1;12,99
+10274;11.02.2026; Sofia Ring;Sofia;Yoga Mat;Fitness;2;24,99
+10275;05.02.2026;SOFIA RING;Sofia;Dumbbell Set;Fitness;1;59,99
+10276;25.02.2026;Burgas Plaza  ;Burgas;TRAIL SHOES;Footwear;2;87,99
+10277;25.02.2026; Plovdiv Center;Plovdiv; Running Shoes;Footwear;2;89,99
+10278;05.02.2026; Varna Grand;Varna;FOOTBALL;Team Sports;1;22,99
+10279;24.02.2026;sofia ring;Sofia;football;Team Sports;2;22,99
+10280;22.02.2026;plovdiv center;Plovdiv;Hiking Backpack 30L;Outdoor;3;69,99
+10281;10.02.2026;Burgas Plaza;Burgas;Tent 2P  ;Outdoor;3;134,99
+10282;08.02.2026;BURGAS PLAZA;Burgas;Dumbbell Set  ;Fitness;1;53,99
+10283;22.02.2026;Plovdiv Center;Plovdiv;DUMBBELL SET;Fitness;2;53,99
+10284;25.02.2026; Plovdiv Center;Plovdiv;TENT 2P;Outdoor;2;119,99
+10285;06.02.2026;Varna Grand;Varna; Swim Goggles;Swimming;1;10,39
+10286;02.02.2026; Plovdiv Center;Plovdiv;YOGA MAT;Fitness;3;22,49
+10287;04.02.2026;burgas plaza;Burgas;Cycling Gloves;Cycling;3;15,99
+10288;03.02.2026;Plovdiv Center;Plovdiv;trail shoes;Footwear;1;109,99
+10289;05.02.2026;Burgas Plaza  ;Burgas;Tent 2P  ;Outdoor;2;149,99
+10290;12.02.2026;Varna Grand;Varna;dumbbell set;Fitness;1;53,99
+10291;17.02.2026;varna grand;Varna; Running Shoes;Footwear;1;89,99
+10292;12.02.2026;Sofia Mall  ;Sofia;Hiking Backpack 30L  ;Outdoor;1;69,99
+;;;;;;;
+10293;27.02.2026; Sofia Mall;Sofia;CYCLING GLOVES;Cycling;3;19,99
+10294;02.02.2026;Sofia Ring  ;Sofia; Yoga Mat;Fitness;1;22,49
+10295;15.02.2026;varna grand;Varna;YOGA MAT;Fitness;2;24,99
+10296;09.02.2026;Sofia Mall;Sofia;trail shoes;Footwear;1;109,99
+10297;17.02.2026;BURGAS PLAZA;Burgas; Swim Goggles;Swimming;2;12,99
+10298;10.02.2026;sofia ring;Sofia;ROAD BIKE HELMET;Cycling;1;49,99
+10299;21.02.2026;Varna Grand;Varna;dumbbell set;Fitness;2;53,99
+10300;27.02.2026;sofia mall;Sofia;Trail Shoes  ;Footwear;2;87,99
+10301;21.02.2026;SOFIA MALL;Sofia;SWIM GOGGLES;Swimming;2;10,39
+10302;10.02.2026;Sofia Ring  ;Sofia; Dumbbell Set;Fitness;2;59,99
+10303;08.02.2026; Plovdiv Center;Plovdiv;Football  ;Team Sports;2;20,69
+10304;17.02.2026;sofia mall;Sofia;Yoga Mat;Fitness;1;24,99
+10305;17.02.2026; Burgas Plaza;Burgas;Swim Goggles;Swimming;2;10,39
+10306;28.02.2026;VARNA GRAND;Varna;RUNNING SHOES;Footwear;2;89,99
+10307;09.02.2026; Plovdiv Center;Plovdiv;hiking backpack 30l;Outdoor;3;69,99
+10308;12.02.2026;SOFIA MALL;Sofia;Cycling Gloves;Cycling;1;19,99
+10309;05.02.2026;plovdiv center;Plovdiv; Football;Team Sports;1;22,99
+10310;27.02.2026;PLOVDIV CENTER;Plovdiv; Swim Goggles;Swimming;3;12,99
+10311;21.02.2026;varna grand;Varna;tent 2p;Outdoor;1;149,99
+10312;02.02.2026;varna grand;Varna;Trail Shoes  ;Footwear;1;109,99
+10313;02.02.2026;Sofia Ring  ;Sofia;Running Shoes;Footwear;1;89,99
+10314;27.02.2026;varna grand;Varna;swim goggles;Swimming;2;11,69
+10315;25.02.2026;SOFIA MALL;Sofia;Road Bike Helmet;Cycling;3;49,99
+10316;28.02.2026;Plovdiv Center;Plovdiv; Road Bike Helmet;Cycling;1;49,99
+10317;26.02.2026;sofia mall;Sofia;ROAD BIKE HELMET;Cycling;1;44,99
+10318;13.02.2026; Varna Grand;Varna;Hiking Backpack 30L  ;Outdoor;1;69,99
+10319;12.02.2026;varna grand;Varna;Tent 2P;Outdoor;2;149,99
+10320;03.02.2026;varna grand;Varna;trail shoes;Footwear;2;87,99
+10321;10.02.2026;Burgas Plaza  ;Burgas;YOGA MAT;Fitness;1;24,99
+10322;22.02.2026;PLOVDIV CENTER;Plovdiv;TRAIL SHOES;Footwear;1;109,99
+10323;23.02.2026; Burgas Plaza;Burgas;TENT 2P;Outdoor;2;149,99
+10324;15.02.2026; Plovdiv Center;Plovdiv;Tent 2P  ;Outdoor;1;149,99
+10325;09.02.2026;varna grand;Varna; Football;Team Sports;3;22,99
+10326;12.02.2026;Varna Grand  ;Varna; Trail Shoes;Footwear;2;109,99
+10327;28.02.2026;Sofia Ring  ;Sofia;RUNNING SHOES;Footwear;2;80,99
+10328;03.02.2026;SOFIA RING;Sofia;Running Shoes  ;Footwear;1;89,99
+10329;19.02.2026;Varna Grand;Varna;Cycling Gloves  ;Cycling;1;15,99
+10330;12.02.2026; Varna Grand;Varna;Yoga Mat  ;Fitness;1;22,49
+10331;05.02.2026;burgas plaza;Burgas;Trail Shoes;Footwear;2;109,99
+10332;21.02.2026;Plovdiv Center  ;Plovdiv;Hiking Backpack 30L;Outdoor;1;69,99
+10333;24.02.2026;Sofia Mall;Sofia;Trail Shoes  ;Footwear;1;98,99
+10334;18.02.2026;Varna Grand  ;Varna;SWIM GOGGLES;Swimming;1;12,99
+10335;07.02.2026;Varna Grand  ;Varna;Road Bike Helmet  ;Cycling;2;49,99
+10336;04.02.2026;SOFIA RING;Sofia;TENT 2P;Outdoor;1;149,99
+10337;23.02.2026;sofia ring;Sofia;Tent 2P  ;Outdoor;2;149,99
+10338;23.02.2026; Plovdiv Center;Plovdiv;Cycling Gloves;Cycling;1;15,99
+10339;10.02.2026;PLOVDIV CENTER;Plovdiv;Swim Goggles  ;Swimming;1;12,99
+10340;08.02.2026; Burgas Plaza;Burgas;Cycling Gloves;Cycling;1;19,99
+10341;26.02.2026;Sofia Ring  ;Sofia; Yoga Mat;Fitness;2;24,99
+10342;19.02.2026;Burgas Plaza;Burgas; Cycling Gloves;Cycling;1;17,99
+10343;20.02.2026;SOFIA RING;Sofia;Swim Goggles  ;Swimming;1;12,99
+10344;23.02.2026; Varna Grand;Varna; Road Bike Helmet;Cycling;3;44,99
+10345;25.02.2026;Varna Grand  ;Varna;Swim Goggles;Swimming;2;10,39
+10346;11.02.2026;Sofia Ring  ;Sofia; Trail Shoes;Footwear;3;109,99
+10347;22.02.2026;varna grand;Varna;Tent 2P;Outdoor;2;149,99
+10348;21.02.2026; Burgas Plaza;Burgas;yoga mat;Fitness;2;24,99
+10349;17.02.2026;Varna Grand;Varna;YOGA MAT;Fitness;1;24,99
+10350;10.02.2026;Sofia Ring  ;Sofia;Swim Goggles;Swimming;1;12,99
+10351;12.02.2026;Sofia Ring;Sofia; Cycling Gloves;Cycling;2;19,99
+10352;07.02.2026;plovdiv center;Plovdiv;Trail Shoes;Footwear;3;87,99
+10353;21.02.2026;Sofia Ring  ;Sofia;Road Bike Helmet;Cycling;1;39,99
+10354;17.02.2026;Sofia Mall;Sofia; Swim Goggles;Swimming;3;12,99
+10355;05.02.2026;Burgas Plaza;Burgas;football;Team Sports;1;18,39
+10356;27.02.2026; Plovdiv Center;Plovdiv;FOOTBALL;Team Sports;2;22,99
+10357;02.02.2026;SOFIA MALL;Sofia; Running Shoes;Footwear;3;71,99
+10358;25.02.2026;sofia ring;Sofia; Road Bike Helmet;Cycling;2;44,99
+10359;16.02.2026; Sofia Mall;Sofia; Football;Team Sports;3;18,39
+10360;16.02.2026; Plovdiv Center;Plovdiv;Road Bike Helmet;Cycling;1;44,99
+10361;03.02.2026;Varna Grand  ;Varna;ROAD BIKE HELMET;Cycling;3;49,99
+10362;14.02.2026;varna grand;Varna;Yoga Mat;Fitness;2;22,49
+10363;20.02.2026;PLOVDIV CENTER;Plovdiv;Dumbbell Set  ;Fitness;1;59,99
+10364;13.02.2026; Plovdiv Center;Plovdiv;Cycling Gloves  ;Cycling;1;19,99
+10365;04.02.2026;BURGAS PLAZA;Burgas;SWIM GOGGLES;Swimming;1;12,99
+10366;09.02.2026;Sofia Mall;Sofia;Tent 2P;Outdoor;2;149,99
+10367;02.02.2026;sofia mall;Sofia; Yoga Mat;Fitness;1;22,49
+10368;08.02.2026;Varna Grand  ;Varna; Football;Team Sports;1;22,99
+10369;07.02.2026;Plovdiv Center  ;Plovdiv; Football;Team Sports;1;20,69
+10370;16.02.2026;VARNA GRAND;Varna;SWIM GOGGLES;Swimming;1;11,69
+10371;13.02.2026; Sofia Mall;Sofia;running shoes;Footwear;2;80,99
+10372;19.02.2026;SOFIA RING;Sofia;dumbbell set;Fitness;1;59,99
+10373;16.02.2026;PLOVDIV CENTER;Plovdiv;Running Shoes;Footwear;2;80,99
+10374;01.02.2026;Burgas Plaza;Burgas; Road Bike Helmet;Cycling;1;44,99
+10375;24.02.2026;Plovdiv Center  ;Plovdiv;Yoga Mat;Fitness;1;22,49
+10376;13.02.2026;SOFIA MALL;Sofia;CYCLING GLOVES;Cycling;1;15,99
+10338;23.02.2026;Plovdiv Center;Plovdiv;Cycling Gloves;Cycling;1;15,99
+10244;13.02.2026;Burgas Plaza  ;Burgas;Hiking Backpack 30L;Outdoor;2;69,99
+10287;04.02.2026; Burgas Plaza;Burgas;Cycling Gloves  ;Cycling;3;15,99
+10336;04.02.2026;Sofia Ring;Sofia;TENT 2P;Outdoor;1;149,99
+10268;03.02.2026;Plovdiv Center;Plovdiv; Yoga Mat;Fitness;2;24,99
+10378;;Sofia Mall;Sofia;;;;
